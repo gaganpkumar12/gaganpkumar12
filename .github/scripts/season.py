@@ -106,6 +106,14 @@ if __name__ == '__main__':
     scene = banner(datetime.now(ZoneInfo('Asia/Kolkata')).date())
     (folder / 'skyline.svg').write_text(scene)
     (folder / 'skyline-still.svg').write_text(still(scene))
-    for project in ('ledger', 'gateway', 'release'):
+    projects = {'ledger': 'Ledger', 'gateway': 'Gateway', 'release': 'Rollouts'}
+    for project, short_name in projects.items():
         scene = Path(f'assets/{project}-scene.svg').read_text()
         (folder / f'{project}-still.svg').write_text(still(scene))
+
+        # On phones, crop the outer mountains so the art and titles stay readable.
+        compact = scene.replace('viewBox="0 0 172 98" width="516"', 'viewBox="32 0 108 98" width="324"')
+        compact = compact.replace('<rect width="172" height="98" rx="6"', '<rect x="32" width="108" height="98" rx="6"')
+        compact = re.sub(r'>[^<>]*</text>', f'>{short_name}</text>', compact)
+        (folder / f'{project}-mobile.svg').write_text(compact)
+        (folder / f'{project}-mobile-still.svg').write_text(still(compact))

@@ -35,7 +35,7 @@ jobs:
           fi
 
           cp "$RUNNER_TEMP"/cards/*.svg .
-          git add -- activity*.svg skyline*.svg ledger-still.svg gateway-still.svg release-still.svg
+          git add -- activity*.svg skyline*.svg ledger-*.svg gateway-*.svg release-*.svg
           if git diff --cached --quiet; then
             echo "Already up to date"
             exit 0
