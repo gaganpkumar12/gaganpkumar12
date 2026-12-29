@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="616" height="618" viewBox="0 0 616 618" role="img" aria-labelledby="title desc" font-family="Arial,sans-serif">
+<title id="title">Skills</title>
+<desc id="desc">Backend — Java, Spring Boot, Rust, Python, Node.js. Data — PostgreSQL, Kafka, DynamoDB, Convex. Cloud — AWS, Docker, Kubernetes, Terraform. Apps — TypeScript, React, Next.js, React Native. Testing — Selenium, TestNG, Appium, Postman.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#171f45"/><stop offset=".66" stop-color="#121937"/><stop offset="1" stop-color="#1e2045"/></linearGradient>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="19" height="19"><circle cx="4" cy="4" r="1" fill="#5068a6" opacity=".29"/></pattern>
+  <g id="train" shape-rendering="crispEdges">
+    <path fill="#0a1030" d="M-27-12h54v13h-54z"/>
+    <path fill="#bcc4ec" d="M-26-12h21v10h-21zM-3-12h20v10H-3zM19-12h5v2h2v3h2v5h-9z"/>
+    <path fill="#edfaff" d="M-25-13h18v2h-18zM-2-13h17v2H-2z"/>
+    <path fill="#34335d" d="M-26-10h21v5h-21zM-3-10h20v5H-3zM19-10h6v5h-6z"/>
+    <path fill="#ffdb83" d="M-24-9h4v3h-4zM-18-9h4v3h-4zM-12-9h4v3h-4zM-1-9h4v3h-4zM5-9h4v3H5zM11-9h4v3h-4z"/>
+    <path fill="currentColor" d="M-26-5h21v2h-21zM-3-5h20v2H-3zM19-5h8v2h-8z"/>
+    <path fill="#fffcba" d="M25-6h3v2h-3z"/>
+  </g>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="url(#sky)"/>
+<rect width="100%" height="100%" rx="12" fill="url(#grid)"/>
+<style>
+ @keyframes run {0%{transform:translateX(0);opacity:0}5%,95%{opacity:1}100%{transform:translateX(449px);opacity:0}}
+</style>
+<path stroke="#aebee8" stroke-width="5" d="M26 68v484"/>
+<g transform="translate(51 16) scale(2.05)"><path fill="#6df4d1" d="M7 2h2v1h-2ZM7 3h2v1h-2ZM4 4h1v1h-1ZM7 4h2v1h-2ZM11 4h1v1h-1ZM3 5h2v1h-2ZM6 5h2v1h-2ZM11 5h2v1h-2ZM2 6h2v1h-2ZM6 6h2v1h-2ZM12 6h2v1h-2ZM1 7h2v1h-2ZM6 7h2v1h-2ZM13 7h2v1h-2ZM1 8h2v1h-2ZM6 8h2v1h-2ZM13 8h2v1h-2ZM2 9h2v1h-2ZM5 9h2v1h-2ZM12 9h2v1h-2ZM3 10h4v1h-4ZM11 10h2v1h-2ZM4 11h3v1h-3ZM11 11h1v1h-1ZM5 12h2v1h-2ZM5 13h2v1h-2Z"/><path fill="#eafaff" d=""/><path fill="#131936" d=""/></g>
+<text x="98" y="43" font-size="28" font-weight="bold" fill="#6df4d1">Backend</text>
+<path d="M26 68H587" stroke="#6df4d1" stroke-width="6" stroke-linecap="round"/>
+<circle cx="26" cy="68" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="26" cy="68" r="6" fill="#6df4d1"/>
+<circle cx="80" cy="68" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="80" cy="68" r="3.5" fill="#fff8eb"/>
+<text x="80" y="105" font-size="23" text-anchor="middle" fill="#ebf2ff">Java</text>
+<circle cx="201" cy="68" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="201" cy="68" r="3.5" fill="#fff8eb"/>
+<text x="201" y="105" font-size="23" text-anchor="middle" fill="#ebf2ff">Spring Boot</text>
+<circle cx="327" cy="68" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="327" cy="68" r="3.5" fill="#fff8eb"/>
+<text x="327" y="105" font-size="23" text-anchor="middle" fill="#ebf2ff">Rust</text>
+<circle cx="424" cy="68" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="424" cy="68" r="3.5" fill="#fff8eb"/>
+<text x="424" y="105" font-size="23" text-anchor="middle" fill="#ebf2ff">Python</text>
+<circle cx="540" cy="68" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="540" cy="68" r="3.5" fill="#fff8eb"/>
+<text x="540" y="105" font-size="23" text-anchor="middle" fill="#ebf2ff">Node.js</text>
+<g transform="translate(82 65) scale(1 1)"><g style="animation:run 13s linear infinite -4.94s"><use href="#train" color="#6df4d1" transform="scale(1.27)"/></g></g>
+<g transform="translate(51 137) scale(2.05)"><path fill="#7fcfff" d="M4 1h8v1h-8ZM3 2h10v1h-10ZM1 3h2v1h-2ZM13 3h2v1h-2ZM1 4h3v1h-3ZM12 4h3v1h-3ZM1 5h14v1h-14ZM3 6h10v1h-10ZM1 7h2v1h-2ZM13 7h2v1h-2ZM1 8h14v1h-14ZM1 9h3v1h-3ZM12 9h3v1h-3ZM3 10h10v1h-10ZM1 11h2v1h-2ZM13 11h2v1h-2ZM1 12h14v1h-14ZM2 13h12v1h-12Z"/><path fill="#eafaff" d="M4 0h8v1h-8ZM2 1h2v1h-2ZM12 1h2v1h-2ZM1 2h2v1h-2ZM13 2h2v1h-2ZM3 3h10v1h-10ZM4 14h8v1h-8Z"/><path fill="#131936" d="M4 4h8v1h-8ZM1 6h2v1h-2ZM13 6h2v1h-2ZM3 7h10v1h-10ZM4 9h8v1h-8ZM1 10h2v1h-2ZM13 10h2v1h-2ZM3 11h10v1h-10Z"/></g>
+<text x="98" y="164" font-size="28" font-weight="bold" fill="#7fcfff">Data</text>
+<path d="M26 189H587" stroke="#7fcfff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="26" cy="189" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="26" cy="189" r="6" fill="#7fcfff"/>
+<circle cx="111" cy="189" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="111" cy="189" r="3.5" fill="#fff8eb"/>
+<text x="111" y="226" font-size="23" text-anchor="middle" fill="#ebf2ff">PostgreSQL</text>
+<circle cx="257" cy="189" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="257" cy="189" r="3.5" fill="#fff8eb"/>
+<text x="257" y="226" font-size="23" text-anchor="middle" fill="#ebf2ff">Kafka</text>
+<circle cx="394" cy="189" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="394" cy="189" r="3.5" fill="#fff8eb"/>
+<text x="394" y="226" font-size="23" text-anchor="middle" fill="#ebf2ff">DynamoDB</text>
+<circle cx="534" cy="189" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="534" cy="189" r="3.5" fill="#fff8eb"/>
+<text x="534" y="226" font-size="23" text-anchor="middle" fill="#ebf2ff">Convex</text>
+<g transform="translate(51 258) scale(2.05)"><path fill="#bd9cff" d="M6 3h5v1h-5ZM5 4h7v1h-7ZM5 5h7v1h-7ZM4 6h9v1h-9ZM2 7h13v1h-13ZM1 8h15v1h-15ZM1 9h15v1h-15ZM0 10h16v1h-16ZM1 11h14v1h-14ZM2 12h12v1h-12Z"/><path fill="#eafaff" d="M6 2h5v1h-5ZM5 3h1v1h-1ZM11 3h1v1h-1ZM4 4h1v1h-1ZM12 4h1v1h-1ZM4 5h1v1h-1ZM12 5h1v1h-1ZM2 6h2v1h-2ZM13 6h2v1h-2ZM1 7h1v1h-1ZM15 7h1v1h-1ZM0 8h1v1h-1ZM0 9h1v1h-1Z"/><path fill="#131936" d=""/></g>
+<text x="98" y="285" font-size="28" font-weight="bold" fill="#bd9cff">Cloud</text>
+<path d="M26 310H587" stroke="#bd9cff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="26" cy="310" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="26" cy="310" r="6" fill="#bd9cff"/>
+<circle cx="111" cy="310" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="111" cy="310" r="3.5" fill="#fff8eb"/>
+<text x="111" y="347" font-size="23" text-anchor="middle" fill="#ebf2ff">AWS</text>
+<circle cx="257" cy="310" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="257" cy="310" r="3.5" fill="#fff8eb"/>
+<text x="257" y="347" font-size="23" text-anchor="middle" fill="#ebf2ff">Docker</text>
+<circle cx="394" cy="310" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="394" cy="310" r="3.5" fill="#fff8eb"/>
+<text x="394" y="347" font-size="23" text-anchor="middle" fill="#ebf2ff">Kubernetes</text>
+<circle cx="534" cy="310" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="534" cy="310" r="3.5" fill="#fff8eb"/>
+<text x="534" y="347" font-size="23" text-anchor="middle" fill="#ebf2ff">Terraform</text>
+<g transform="translate(51 379) scale(2.05)"><path fill="#ff9bc5" d="M3 0h10v1h-10ZM2 1h1v1h-1ZM13 1h1v1h-1ZM2 2h1v1h-1ZM13 2h1v1h-1ZM2 3h1v1h-1ZM13 3h1v1h-1ZM2 4h1v1h-1ZM5 4h6v1h-6ZM13 4h1v1h-1ZM2 5h1v1h-1ZM5 5h6v1h-6ZM13 5h1v1h-1ZM2 6h1v1h-1ZM5 6h2v1h-2ZM9 6h2v1h-2ZM13 6h1v1h-1ZM2 7h1v1h-1ZM5 7h2v1h-2ZM9 7h2v1h-2ZM13 7h1v1h-1ZM2 8h1v1h-1ZM5 8h6v1h-6ZM13 8h1v1h-1ZM2 9h1v1h-1ZM5 9h6v1h-6ZM13 9h1v1h-1ZM2 10h1v1h-1ZM13 10h1v1h-1ZM2 11h1v1h-1ZM13 11h1v1h-1ZM2 12h12v1h-12ZM2 13h4v1h-4ZM10 13h4v1h-4ZM2 14h12v1h-12ZM3 15h10v1h-10Z"/><path fill="#eafaff" d="M3 1h10v1h-10ZM7 6h2v1h-2ZM7 7h2v1h-2ZM6 13h4v1h-4Z"/><path fill="#131936" d="M3 2h10v1h-10ZM3 3h10v1h-10ZM3 4h2v1h-2ZM11 4h2v1h-2ZM3 5h2v1h-2ZM11 5h2v1h-2ZM3 6h2v1h-2ZM11 6h2v1h-2ZM3 7h2v1h-2ZM11 7h2v1h-2ZM3 8h2v1h-2ZM11 8h2v1h-2ZM3 9h2v1h-2ZM11 9h2v1h-2ZM3 10h10v1h-10ZM3 11h10v1h-10Z"/></g>
+<text x="98" y="406" font-size="28" font-weight="bold" fill="#ff9bc5">Apps</text>
+<path d="M26 431H587" stroke="#ff9bc5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="26" cy="431" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="26" cy="431" r="6" fill="#ff9bc5"/>
+<circle cx="111" cy="431" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="111" cy="431" r="3.5" fill="#fff8eb"/>
+<text x="111" y="468" font-size="23" text-anchor="middle" fill="#ebf2ff">TypeScript</text>
+<circle cx="257" cy="431" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="257" cy="431" r="3.5" fill="#fff8eb"/>
+<text x="257" y="468" font-size="23" text-anchor="middle" fill="#ebf2ff">React</text>
+<circle cx="394" cy="431" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="394" cy="431" r="3.5" fill="#fff8eb"/>
+<text x="394" y="468" font-size="23" text-anchor="middle" fill="#ebf2ff">Next.js</text>
+<circle cx="534" cy="431" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="534" cy="431" r="3.5" fill="#fff8eb"/>
+<text x="534" y="468" font-size="23" text-anchor="middle" fill="#ebf2ff">React Native</text>
+<g transform="translate(531 428) scale(-1 1)"><g style="animation:run 13s linear infinite -7.93s"><use href="#train" color="#ff9bc5" transform="scale(1.27)"/></g></g>
+<g transform="translate(51 500) scale(2.05)"><path fill="#ffca74" d="M5 2h2v1h-2ZM9 2h2v1h-2ZM5 3h2v1h-2ZM9 3h2v1h-2ZM5 4h2v1h-2ZM9 4h2v1h-2ZM5 5h2v1h-2ZM9 5h2v1h-2ZM4 6h2v1h-2ZM10 6h2v1h-2ZM4 7h2v1h-2ZM10 7h2v1h-2ZM3 8h2v1h-2ZM11 8h2v1h-2ZM3 9h3v1h-3ZM8 9h5v1h-5ZM2 10h12v1h-12ZM1 11h3v1h-3ZM5 11h10v1h-10ZM1 12h3v1h-3ZM5 12h5v1h-5ZM12 12h3v1h-3ZM0 13h16v1h-16ZM0 14h16v1h-16ZM1 15h14v1h-14Z"/><path fill="#eafaff" d="M5 0h6v1h-6ZM4 1h8v1h-8ZM4 11h1v1h-1ZM4 12h1v1h-1ZM10 12h2v1h-2Z"/><path fill="#131936" d="M7 2h2v1h-2ZM7 3h2v1h-2ZM7 4h2v1h-2ZM7 5h2v1h-2ZM6 6h4v1h-4ZM6 7h4v1h-4ZM5 8h6v1h-6ZM6 9h2v1h-2Z"/></g>
+<text x="98" y="527" font-size="28" font-weight="bold" fill="#ffca74">Testing</text>
+<path d="M26 552H587" stroke="#ffca74" stroke-width="6" stroke-linecap="round"/>
+<circle cx="26" cy="552" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="26" cy="552" r="6" fill="#ffca74"/>
+<circle cx="111" cy="552" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="111" cy="552" r="3.5" fill="#fff8eb"/>
+<text x="111" y="589" font-size="23" text-anchor="middle" fill="#ebf2ff">Selenium</text>
+<circle cx="257" cy="552" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="257" cy="552" r="3.5" fill="#fff8eb"/>
+<text x="257" y="589" font-size="23" text-anchor="middle" fill="#ebf2ff">TestNG</text>
+<circle cx="394" cy="552" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="394" cy="552" r="3.5" fill="#fff8eb"/>
+<text x="394" y="589" font-size="23" text-anchor="middle" fill="#ebf2ff">Appium</text>
+<circle cx="534" cy="552" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="534" cy="552" r="3.5" fill="#fff8eb"/>
+<text x="534" y="589" font-size="23" text-anchor="middle" fill="#ebf2ff">Postman</text>
+</svg>

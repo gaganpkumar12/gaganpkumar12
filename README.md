@@ -59,6 +59,17 @@
   </tr>
 </table>
 
+## Skills
+
+<a href="https://www.gaganpkumar.me/#skills-title">
+  <picture>
+    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/skills-mobile-still.svg">
+    <source media="(max-width: 700px)" srcset="assets/skills-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/skills-still.svg">
+    <img src="assets/skills.svg" width="100%" alt="Backend — Java, Spring Boot, Rust, Python, Node.js. Data — PostgreSQL, Kafka, DynamoDB, Convex. Cloud — AWS, Docker, Kubernetes, Terraform. Apps — TypeScript, React, Next.js, React Native. Testing — Selenium, TestNG, Appium, Postman.">
+  </picture>
+</a>
+
 ## GitHub stats
 
 <picture>
