@@ -57,6 +57,41 @@
       <a href="https://www.gaganpkumar.me/work/kubernetes-release-controller#demo">Demo&nbsp;↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/payment-dispute-operations" title="View Payment dispute operations on GitHub">
+        <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/disputes-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/disputes-mobile.svg">
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/disputes-still.svg">
+          <img src="assets/disputes-scene.svg" width="100%" alt="Payment dispute operations">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/payment-dispute-operations#demo">Demo&nbsp;↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/single-tenant-restore" title="View Single-tenant backup and restore on GitHub">
+        <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/restore-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/restore-mobile.svg">
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/restore-still.svg">
+          <img src="assets/restore-scene.svg" width="100%" alt="Single-tenant backup and restore">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/single-tenant-restore#demo">Demo&nbsp;↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/invoice-po-review" title="View Purchase order and invoice review on GitHub">
+        <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/invoice-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/invoice-mobile.svg">
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/invoice-still.svg">
+          <img src="assets/invoice-scene.svg" width="100%" alt="Purchase order and invoice review">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/invoice-po-review#demo">Demo&nbsp;↗</a>
+    </td>
+  </tr>
 </table>
 
 ## Skills
