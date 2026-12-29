@@ -47,7 +47,7 @@
   <radialGradient id="bloom">
     <stop stop-color="#ffde8d" stop-opacity=".8"/><stop offset="1" stop-color="#ffb176" stop-opacity="0"/>
   </radialGradient>
-  <clipPath id="edge"><rect width="520" height="188" rx="6"/></clipPath>
+  <clipPath id="edge"><rect width="520" height="180" rx="6"/></clipPath>
 </defs>
 <g clip-path="url(#edge)">
 <rect width="520" height="180" fill="url(#sky)"/>

@@ -1,43 +1,20 @@
-<svg style="background:#121c3e" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" width="960" height="650"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" width="960" height="650"
     font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats and contribution calendar</title>
-<desc id="desc">Dec 28, 2025 – Dec 29, 2026. 3,380 contributions, 237 active days, 30d best streak, 190 public commits, 16 public prs, 18 public repos.</desc>
+<desc id="desc">Dec 28, 2025 – Dec 29, 2026. 3,378 contributions, 237 active days, 30d best streak, 188 public commits, 16 public prs, 18 public repos.</desc>
 <defs>
   <linearGradient id="night" x2="1" y2="1">
     <stop stop-color="#191f49"/><stop offset=".55" stop-color="#151c3e"/><stop offset="1" stop-color="#111833"/>
   </linearGradient>
 </defs>
-<rect width="960" height="650" fill="#121c3e"/>
-<style>
- @keyframes powder {0%{transform:translate(0,0)}25%{transform:translate(9px,35px)}
-  50%{transform:translate(2px,70px)}75%{transform:translate(-6px,105px)}
-  100%{transform:translate(0,140px)}}
-</style>
-<defs><path id="dots0" d="M202 124h2v2h-2ZM40 109h2v2h-2ZM640 21h2v2h-2ZM131 93h2v2h-2ZM775 64h2v2h-2ZM710 75h2v2h-2ZM558 90h2v2h-2ZM368 78h2v2h-2ZM77 87h2v2h-2ZM38 126h2v2h-2ZM797 19h2v2h-2ZM254 51h2v2h-2ZM320 76h2v2h-2ZM305 94h2v2h-2ZM319 40h2v2h-2ZM724 138h2v2h-2ZM113 17h2v2h-2ZM422 32h2v2h-2ZM393 88h2v2h-2ZM633 103h2v2h-2ZM147 39h2v2h-2ZM661 92h2v2h-2ZM880 83h2v2h-2ZM90 73h2v2h-2ZM166 135h2v2h-2ZM55 25h2v2h-2ZM968 81h2v2h-2ZM66 88h2v2h-2ZM878 97h2v2h-2ZM518 42h2v2h-2ZM321 104h2v2h-2ZM567 29h2v2h-2ZM647 111h2v2h-2ZM267 30h2v2h-2ZM346 47h2v2h-2ZM149 40h2v2h-2ZM503 105h2v2h-2ZM437 79h2v2h-2ZM386 75h2v2h-2ZM503 42h2v2h-2ZM681 72h2v2h-2ZM587 66h2v2h-2ZM751 28h2v2h-2ZM593 71h2v2h-2ZM419 45h2v2h-2ZM352 76h2v2h-2ZM747 44h2v2h-2ZM144 98h2v2h-2ZM327 81h2v2h-2ZM402 18h2v2h-2ZM670 134h2v2h-2ZM75 14h2v2h-2ZM858 97h2v2h-2ZM174 21h2v2h-2ZM172 56h2v2h-2ZM98 134h2v2h-2ZM7 131h2v2h-2ZM797 138h2v2h-2ZM679 94h2v2h-2ZM669 55h2v2h-2ZM458 51h2v2h-2ZM694 39h2v2h-2ZM186 47h2v2h-2ZM311 113h2v2h-2ZM368 46h2v2h-2ZM511 51h2v2h-2ZM422 5h2v2h-2ZM98 129h2v2h-2ZM219 127h2v2h-2ZM303 110h2v2h-2ZM928 65h2v2h-2ZM952 16h2v2h-2ZM494 60h2v2h-2ZM332 97h2v2h-2ZM608 84h2v2h-2ZM414 28h2v2h-2ZM141 36h2v2h-2ZM318 40h2v2h-2ZM48 11h2v2h-2ZM623 55h2v2h-2ZM840 24h2v2h-2ZM526 139h2v2h-2ZM705 57h2v2h-2ZM185 18h2v2h-2ZM-7 29h2v2h-2ZM179 63h2v2h-2ZM28 38h2v2h-2ZM222 26h2v2h-2ZM628 21h2v2h-2ZM394 60h2v2h-2ZM913 44h2v2h-2ZM696 79h2v2h-2ZM109 42h2v2h-2ZM254 134h2v2h-2ZM42 79h2v2h-2ZM474 111h2v2h-2ZM520 102h2v2h-2ZM925 23h2v2h-2ZM67 72h2v2h-2ZM163 113h2v2h-2ZM725 80h2v2h-2ZM653 112h2v2h-2ZM676 20h2v2h-2ZM945 7h2v2h-2ZM682 45h2v2h-2ZM236 10h2v2h-2ZM230 92h2v2h-2ZM520 2h2v2h-2ZM901 130h2v2h-2ZM0 2h2v2h-2ZM316 12h2v2h-2ZM406 11h2v2h-2ZM21 104h2v2h-2ZM883 103h2v2h-2ZM407 104h2v2h-2ZM686 57h2v2h-2ZM493 86h2v2h-2ZM375 69h2v2h-2ZM38 77h2v2h-2ZM11 35h2v2h-2ZM684 54h2v2h-2ZM507 6h2v2h-2ZM386 21h2v2h-2ZM7 34h2v2h-2ZM294 27h2v2h-2ZM640 71h2v2h-2ZM191 100h2v2h-2ZM24 17h2v2h-2ZM487 139h2v2h-2ZM428 108h2v2h-2ZM116 29h2v2h-2ZM367 57h2v2h-2ZM149 32h2v2h-2ZM440 23h2v2h-2ZM99 40h2v2h-2ZM387 82h2v2h-2ZM895 115h2v2h-2ZM260 133h2v2h-2ZM853 125h2v2h-2ZM652 35h2v2h-2ZM175 65h2v2h-2ZM445 13h2v2h-2ZM384 42h2v2h-2ZM615 17h2v2h-2ZM178 96h2v2h-2ZM459 39h2v2h-2ZM61 36h2v2h-2ZM412 37h2v2h-2ZM330 130h2v2h-2ZM626 26h2v2h-2ZM899 19h2v2h-2ZM403 105h2v2h-2ZM652 80h2v2h-2ZM37 47h2v2h-2ZM649 4h2v2h-2ZM291 42h2v2h-2ZM471 74h2v2h-2ZM330 103h2v2h-2ZM124 104h2v2h-2ZM788 100h2v2h-2ZM514 123h2v2h-2ZM325 61h2v2h-2ZM655 90h2v2h-2ZM96 73h2v2h-2ZM322 1h2v2h-2ZM234 65h2v2h-2ZM222 95h2v2h-2ZM401 89h2v2h-2ZM352 120h2v2h-2ZM97 79h2v2h-2ZM705 39h2v2h-2ZM909 26h2v2h-2ZM573 14h2v2h-2ZM564 134h2v2h-2ZM66 22h2v2h-2ZM270 19h2v2h-2ZM767 113h2v2h-2ZM605 30h2v2h-2ZM587 32h2v2h-2ZM634 128h2v2h-2ZM137 64h2v2h-2ZM8 123h2v2h-2ZM796 115h2v2h-2ZM4 128h2v2h-2ZM587 96h2v2h-2ZM278 108h2v2h-2ZM21 132h2v2h-2ZM471 37h2v2h-2ZM815 134h2v2h-2ZM575 72h2v2h-2ZM573 71h2v2h-2ZM212 74h2v2h-2Z"/></defs>
-<g opacity="0.22" fill="#e2f6ff" style="animation:powder 8s linear infinite">
-<use href="#dots0" y="-140"/>
-<use href="#dots0" y="0"/>
-<use href="#dots0" y="140"/>
-<use href="#dots0" y="280"/>
-<use href="#dots0" y="420"/>
-<use href="#dots0" y="560"/>
-</g>
-<defs><path id="dots1" d="M499 77h3v3h-3ZM789 12h3v3h-3ZM143 39h3v3h-3ZM14 112h3v3h-3ZM821 37h3v3h-3ZM747 136h3v3h-3ZM175 14h7v2h-7ZM178 11h1v8h-1ZM338 3h3v3h-3ZM175 76h3v3h-3ZM931 14h3v3h-3ZM701 7h3v3h-3ZM18 90h3v3h-3ZM186 81h3v3h-3ZM806 8h3v3h-3ZM622 22h3v3h-3ZM667 92h3v3h-3ZM278 59h3v3h-3ZM702 74h3v3h-3ZM578 62h3v3h-3ZM717 135h3v3h-3ZM690 19h3v3h-3ZM364 97h3v3h-3ZM247 83h3v3h-3ZM880 97h3v3h-3ZM111 57h3v3h-3ZM36 11h3v3h-3ZM178 93h3v3h-3ZM172 103h3v3h-3ZM208 38h3v3h-3ZM745 107h3v3h-3ZM448 39h3v3h-3ZM324 69h3v3h-3ZM944 88h3v3h-3ZM480 41h3v3h-3ZM451 43h7v2h-7ZM454 40h1v8h-1ZM205 96h3v3h-3ZM525 98h3v3h-3ZM724 79h3v3h-3ZM323 120h3v3h-3ZM426 115h3v3h-3ZM24 10h3v3h-3ZM435 128h3v3h-3ZM60 55h3v3h-3ZM549 27h7v2h-7ZM552 24h1v8h-1ZM401 110h3v3h-3ZM141 38h3v3h-3ZM535 111h3v3h-3ZM141 46h3v3h-3ZM21 114h3v3h-3ZM152 11h3v3h-3ZM83 80h3v3h-3ZM543 80h3v3h-3ZM898 114h3v3h-3ZM967 4h3v3h-3ZM609 62h7v2h-7ZM612 59h1v8h-1ZM505 30h3v3h-3ZM477 109h3v3h-3ZM905 7h3v3h-3ZM415 72h7v2h-7ZM418 69h1v8h-1ZM169 110h3v3h-3ZM212 25h3v3h-3ZM213 107h3v3h-3ZM714 19h3v3h-3ZM303 93h3v3h-3ZM804 43h3v3h-3ZM968 111h3v3h-3ZM346 129h3v3h-3ZM316 54h3v3h-3ZM688 45h3v3h-3ZM361 73h3v3h-3ZM299 26h3v3h-3ZM624 35h3v3h-3ZM153 8h7v2h-7ZM156 5h1v8h-1ZM241 38h3v3h-3ZM194 19h3v3h-3Z"/></defs>
-<g opacity="0.34" fill="#e2f6ff" style="animation:powder 4.6s linear infinite">
-<use href="#dots1" y="-140"/>
-<use href="#dots1" y="0"/>
-<use href="#dots1" y="140"/>
-<use href="#dots1" y="280"/>
-<use href="#dots1" y="420"/>
-<use href="#dots1" y="560"/>
-</g>
+<rect width="960" height="650" rx="12" fill="url(#night)"/>
 <g transform="scale(1.5)">
 <path stroke="#363c67" stroke-width="2" d="M320 31v220M24 280h592"/>
 <g transform="translate(39 36) scale(2.6)">
           <path fill="#277985" d="M1 10h4v5H1zM6 6h4v9H6zM11 1h4v14h-4z"/>
           <path fill="#6cf2cf" d="M1 9h3v5H1zM6 5h3v9H6zM11 0h3v14h-3z"/>
           <path fill="#ceffed" d="M1 9h3v1H1zM6 5h3v1H6zM11 0h3v1h-3z"/></g>
-<text x="102" y="57" font-size="42" font-weight="bold" fill="#fff9ee">3,380</text>
+<text x="102" y="57" font-size="42" font-weight="bold" fill="#fff9ee">3,378</text>
 <text x="102" y="87" font-size="26" fill="#c2cdee">Contributions</text>
 <g transform="translate(359 36) scale(2.6)">
           <path fill="#8461cf" d="M1 3h14v12H1z"/>
@@ -55,7 +32,7 @@
 <g transform="translate(359 120) scale(2.6)">
           <path fill="#ffb071" fill-rule="evenodd" d="M0 7h3V5h2V3h6v2h2v2h3v2h-3v2h-2v2H5v-2H3V9H0zM5 7v2h1v2h4V9h1V7h-1V5H6v2z"/>
           <path fill="#ffe5a2" d="M5 3h6v1H5zM3 5h2v1H3z"/></g>
-<text x="422" y="141" font-size="42" font-weight="bold" fill="#fff9ee">190</text>
+<text x="422" y="141" font-size="42" font-weight="bold" fill="#fff9ee">188</text>
 <text x="422" y="171" font-size="26" fill="#c2cdee">Public commits</text>
 <g transform="translate(39 204) scale(2.6)">
           <path fill="#66cfff" fill-rule="evenodd" d="M1 1h5v5H4v5h2v5H1v-5h1V6H1zM3 3v1h1V3zM3 13v1h1v-1zM10 0h1v3h3v1h1v7h1v5h-5v-5h2V5h-2v2h-1V6H9V5H8V4H7V3h1V2h1V1h1zM13 13v1h1v-1z"/></g>
