@@ -1,4 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 98" width="516" height="294" role="img" aria-label="K8s rollouts">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Rollouts">
+<rect x="-5" y="-5" width="410" height="220" fill="#121c3e"/>
+<defs><path id="dots0" d="M176 4h2v2h-2ZM118 11h2v2h-2ZM354 50h2v2h-2ZM243 56h2v2h-2ZM198 106h2v2h-2ZM122 2h2v2h-2ZM340 34h2v2h-2ZM31 69h2v2h-2ZM338 94h2v2h-2ZM261 56h2v2h-2ZM193 121h2v2h-2ZM204 102h2v2h-2ZM245 9h2v2h-2ZM239 98h2v2h-2ZM202 86h2v2h-2ZM245 73h2v2h-2ZM194 130h2v2h-2ZM34 26h2v2h-2ZM364 122h2v2h-2ZM183 124h2v2h-2ZM167 96h2v2h-2ZM92 93h2v2h-2ZM254 21h2v2h-2ZM256 17h2v2h-2ZM274 2h2v2h-2ZM216 55h2v2h-2ZM166 116h2v2h-2ZM145 68h2v2h-2ZM253 38h2v2h-2ZM176 121h2v2h-2ZM263 59h2v2h-2ZM404 134h2v2h-2ZM263 36h2v2h-2ZM308 60h2v2h-2ZM199 111h2v2h-2ZM16 1h2v2h-2ZM253 120h2v2h-2ZM145 38h2v2h-2ZM36 69h2v2h-2ZM126 19h2v2h-2ZM274 36h2v2h-2ZM365 105h2v2h-2ZM364 103h2v2h-2ZM225 138h2v2h-2ZM383 115h2v2h-2ZM311 97h2v2h-2ZM136 51h2v2h-2ZM317 58h2v2h-2ZM191 122h2v2h-2ZM227 1h2v2h-2ZM2 3h2v2h-2ZM108 97h2v2h-2ZM375 3h2v2h-2ZM23 111h2v2h-2ZM-6 52h2v2h-2ZM114 33h2v2h-2ZM0 62h2v2h-2ZM226 68h2v2h-2ZM36 128h2v2h-2ZM9 124h2v2h-2ZM91 29h2v2h-2ZM155 26h2v2h-2ZM101 18h2v2h-2ZM211 84h2v2h-2ZM209 88h2v2h-2ZM102 53h2v2h-2ZM8 25h2v2h-2ZM34 33h2v2h-2ZM244 115h2v2h-2ZM138 68h2v2h-2ZM180 54h2v2h-2ZM165 67h2v2h-2ZM21 107h2v2h-2ZM340 67h2v2h-2ZM147 135h2v2h-2ZM295 66h2v2h-2ZM324 21h2v2h-2ZM70 135h2v2h-2ZM42 101h2v2h-2ZM324 14h2v2h-2Z"/></defs>
+<g opacity="0.50" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+<use href="#dots0" y="140"/>
+</g>
+<defs><path id="dots1" d="M369 130h3v3h-3ZM393 110h7v2h-7ZM396 107h1v8h-1ZM398 68h3v3h-3ZM-8 102h3v3h-3ZM219 8h3v3h-3ZM-2 4h3v3h-3ZM258 47h3v3h-3ZM178 30h3v3h-3ZM365 39h3v3h-3ZM322 5h3v3h-3ZM30 123h3v3h-3ZM170 13h7v2h-7ZM173 10h1v8h-1ZM23 49h3v3h-3ZM14 70h3v3h-3ZM319 91h3v3h-3ZM187 121h3v3h-3ZM116 127h7v2h-7ZM119 124h1v8h-1ZM76 5h3v3h-3ZM78 99h3v3h-3ZM279 115h3v3h-3ZM251 48h3v3h-3ZM159 40h7v2h-7ZM162 37h1v8h-1ZM185 33h3v3h-3ZM281 129h3v3h-3ZM87 11h3v3h-3ZM367 101h3v3h-3ZM368 101h3v3h-3ZM51 10h7v2h-7ZM54 7h1v8h-1ZM281 111h3v3h-3ZM113 20h3v3h-3ZM294 71h3v3h-3Z"/></defs>
+<g opacity="0.77" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+<use href="#dots1" y="140"/>
+</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 98" x="27" y="3" width="346" height="204" role="img" aria-label="K8s rollouts">
 
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1c1c58"/><stop offset=".56" stop-color="#8552b6"/><stop offset=".82" stop-color="#fda4e0"/></linearGradient>
@@ -125,3 +140,5 @@
 </g></g>
 </g><rect y="49" width="172" height="49" fill="url(#fade)"/>
 <text x="86" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#fffaed">K8s rollouts</text></g></svg>
+
+</svg>

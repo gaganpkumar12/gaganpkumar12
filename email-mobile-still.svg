@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="70" viewBox="0 0 132 70"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Email">
+<rect x="-5" y="-5" width="142" height="80" fill="#121c3e"/>
+<defs><path id="dots0" d="M-7 15h2v2h-2ZM46 130h2v2h-2ZM69 83h2v2h-2ZM80 24h2v2h-2ZM84 79h2v2h-2ZM138 4h2v2h-2ZM-4 24h2v2h-2ZM29 93h2v2h-2ZM-5 115h2v2h-2ZM76 90h2v2h-2ZM27 101h2v2h-2ZM117 77h2v2h-2ZM106 53h2v2h-2ZM119 139h2v2h-2ZM38 68h2v2h-2ZM55 56h2v2h-2ZM107 130h2v2h-2ZM22 72h2v2h-2ZM54 97h2v2h-2ZM1 3h2v2h-2ZM39 80h2v2h-2ZM7 120h2v2h-2ZM101 120h2v2h-2ZM47 9h2v2h-2ZM49 115h2v2h-2ZM125 47h2v2h-2Z"/></defs>
+<g opacity="0.34" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+</g>
+<defs><path id="dots1" d="M73 63h3v3h-3ZM68 30h3v3h-3ZM116 43h7v2h-7ZM119 40h1v8h-1ZM77 25h3v3h-3ZM134 0h3v3h-3ZM129 31h3v3h-3ZM93 120h3v3h-3ZM41 13h3v3h-3ZM139 124h3v3h-3ZM37 40h3v3h-3Z"/></defs>
+<g opacity="0.52" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+</g>
+<text x="58" y="47.6" font-size="24" font-weight="600" fill="#99edff" text-anchor="middle">Email</text><path d="M26 54.6h65" stroke="#62b6dc" stroke-width="1.5"/>
+</svg>

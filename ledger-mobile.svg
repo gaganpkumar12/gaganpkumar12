@@ -1,4 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 0 108 98" width="324" height="294" role="img" aria-label="Settlement">
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="165" viewBox="0 0 200 165"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Ledger">
+<rect x="-5" y="-5" width="210" height="175" fill="#121c3e"/>
+<style>
+ @keyframes powder {0%{transform:translate(0,0)}25%{transform:translate(9px,35px)}
+  50%{transform:translate(2px,70px)}75%{transform:translate(-6px,105px)}
+  100%{transform:translate(0,140px)}}
+</style>
+<defs><path id="dots0" d="M185 112h2v2h-2ZM68 117h2v2h-2ZM147 131h2v2h-2ZM50 2h2v2h-2ZM9 52h2v2h-2ZM37 13h2v2h-2ZM192 126h2v2h-2ZM81 19h2v2h-2ZM105 58h2v2h-2ZM92 64h2v2h-2ZM174 82h2v2h-2ZM164 123h2v2h-2ZM202 0h2v2h-2ZM156 94h2v2h-2ZM103 53h2v2h-2ZM165 104h2v2h-2ZM55 39h2v2h-2ZM175 111h2v2h-2ZM8 100h2v2h-2ZM64 26h2v2h-2ZM19 7h2v2h-2ZM113 98h2v2h-2ZM184 91h2v2h-2ZM116 115h2v2h-2ZM167 44h2v2h-2ZM191 58h2v2h-2ZM17 28h2v2h-2ZM187 0h2v2h-2ZM47 121h2v2h-2ZM57 10h2v2h-2ZM93 23h2v2h-2ZM129 62h2v2h-2ZM154 35h2v2h-2ZM183 63h2v2h-2ZM33 33h2v2h-2ZM22 126h2v2h-2ZM57 41h2v2h-2ZM92 96h2v2h-2ZM94 68h2v2h-2ZM152 6h2v2h-2Z"/></defs>
+<g opacity="0.50" fill="#e2f6ff" style="animation:powder 8s linear infinite">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+<use href="#dots0" y="140"/>
+</g>
+<defs><path id="dots1" d="M7 76h3v3h-3ZM105 15h3v3h-3ZM156 27h3v3h-3ZM202 16h3v3h-3ZM3 130h3v3h-3ZM183 49h7v2h-7ZM186 46h1v8h-1ZM2 54h7v2h-7ZM5 51h1v8h-1ZM2 123h3v3h-3ZM196 20h3v3h-3ZM68 12h3v3h-3ZM56 59h3v3h-3ZM59 103h3v3h-3ZM115 95h3v3h-3ZM-1 25h3v3h-3ZM191 83h3v3h-3ZM2 64h3v3h-3Z"/></defs>
+<g opacity="0.77" fill="#e2f6ff" style="animation:powder 4.6s linear infinite">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+<use href="#dots1" y="140"/>
+</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 0 108 98" x="12" y="3" width="176" height="159" role="img" aria-label="Settlement">
 <style>
  @keyframes float {0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)}}
  @keyframes shine {0%,100%{opacity:.34}50%{opacity:1}}
@@ -128,3 +148,5 @@
 <path style="animation:shine 1.8s ease infinite" transform="translate(108 45)" d="M-1-4h2v3h3v2H1v3h-2V1h-3v-2h3z" fill="#fff5ac"/>
 </g><rect y="49" width="172" height="49" fill="url(#fade)"/>
 <text x="86" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#fffaed">Ledger</text></g></svg>
+
+</svg>

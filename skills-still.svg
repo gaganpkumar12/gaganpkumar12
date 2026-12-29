@@ -1,0 +1,98 @@
+<svg style="background:#121c3e" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" width="1024" height="405" viewBox="0 0 1024 405" role="img" aria-labelledby="title desc" font-family="Arial,sans-serif">
+<title id="title">Skills</title>
+<desc id="desc">Backend — Java, Spring Boot, Rust, Python, Node.js. Data — PostgreSQL, Kafka, DynamoDB, Convex. Cloud — AWS, Docker, Kubernetes, Terraform. Apps — TypeScript, React, Next.js, React Native. Testing — Selenium, TestNG, Appium, Postman.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#171f45"/><stop offset=".66" stop-color="#121937"/><stop offset="1" stop-color="#1e2045"/></linearGradient>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="19" height="19"><circle cx="4" cy="4" r="1" fill="#5068a6" opacity=".29"/></pattern>
+  <g id="train" shape-rendering="crispEdges">
+    <path fill="#0a1030" d="M-27-12h54v13h-54z"/>
+    <path fill="#bcc4ec" d="M-26-12h21v10h-21zM-3-12h20v10H-3zM19-12h5v2h2v3h2v5h-9z"/>
+    <path fill="#edfaff" d="M-25-13h18v2h-18zM-2-13h17v2H-2z"/>
+    <path fill="#34335d" d="M-26-10h21v5h-21zM-3-10h20v5H-3zM19-10h6v5h-6z"/>
+    <path fill="#ffdb83" d="M-24-9h4v3h-4zM-18-9h4v3h-4zM-12-9h4v3h-4zM-1-9h4v3h-4zM5-9h4v3H5zM11-9h4v3h-4z"/>
+    <path fill="currentColor" d="M-26-5h21v2h-21zM-3-5h20v2H-3zM19-5h8v2h-8z"/>
+    <path fill="#fffcba" d="M25-6h3v2h-3z"/>
+  </g>
+</defs>
+<rect width="100%" height="100%" fill="#121c3e"/>
+<rect width="100%" height="100%" rx="12" fill="url(#grid)"/>
+<defs><path id="dots0" d="M132 82h2v2h-2ZM118 75h2v2h-2ZM388 108h2v2h-2ZM661 17h2v2h-2ZM19 7h2v2h-2ZM376 101h2v2h-2ZM907 79h2v2h-2ZM323 131h2v2h-2ZM385 80h2v2h-2ZM202 14h2v2h-2ZM861 62h2v2h-2ZM694 56h2v2h-2ZM795 118h2v2h-2ZM705 74h2v2h-2ZM356 132h2v2h-2ZM48 136h2v2h-2ZM486 16h2v2h-2ZM962 131h2v2h-2ZM31 73h2v2h-2ZM798 80h2v2h-2ZM306 42h2v2h-2ZM320 104h2v2h-2ZM208 86h2v2h-2ZM665 97h2v2h-2ZM322 73h2v2h-2ZM866 97h2v2h-2ZM256 55h2v2h-2ZM708 123h2v2h-2ZM522 18h2v2h-2ZM490 127h2v2h-2ZM728 112h2v2h-2ZM321 51h2v2h-2ZM910 90h2v2h-2ZM620 74h2v2h-2ZM956 78h2v2h-2ZM569 54h2v2h-2ZM18 24h2v2h-2ZM865 81h2v2h-2ZM434 63h2v2h-2ZM53 133h2v2h-2ZM362 102h2v2h-2ZM833 23h2v2h-2ZM303 74h2v2h-2ZM437 1h2v2h-2ZM716 79h2v2h-2ZM992 111h2v2h-2ZM904 71h2v2h-2ZM1026 100h2v2h-2ZM636 72h2v2h-2ZM586 32h2v2h-2ZM289 108h2v2h-2ZM346 110h2v2h-2ZM365 43h2v2h-2ZM795 130h2v2h-2ZM926 12h2v2h-2ZM764 115h2v2h-2ZM916 4h2v2h-2ZM906 113h2v2h-2ZM57 127h2v2h-2ZM590 91h2v2h-2ZM694 49h2v2h-2ZM127 35h2v2h-2ZM764 22h2v2h-2ZM357 65h2v2h-2ZM236 51h2v2h-2ZM444 6h2v2h-2ZM626 111h2v2h-2ZM790 64h2v2h-2ZM692 56h2v2h-2ZM374 91h2v2h-2ZM108 109h2v2h-2ZM112 78h2v2h-2ZM952 107h2v2h-2ZM369 19h2v2h-2ZM227 113h2v2h-2ZM30 47h2v2h-2ZM998 37h2v2h-2ZM733 115h2v2h-2ZM852 127h2v2h-2ZM976 106h2v2h-2ZM980 79h2v2h-2ZM1015 89h2v2h-2ZM381 19h2v2h-2ZM1028 31h2v2h-2ZM813 1h2v2h-2ZM196 110h2v2h-2ZM950 51h2v2h-2ZM993 85h2v2h-2ZM940 40h2v2h-2ZM518 14h2v2h-2ZM363 119h2v2h-2ZM58 13h2v2h-2ZM961 27h2v2h-2ZM100 114h2v2h-2ZM758 73h2v2h-2ZM433 20h2v2h-2ZM711 51h2v2h-2ZM396 106h2v2h-2ZM825 121h2v2h-2ZM264 101h2v2h-2ZM158 109h2v2h-2ZM299 14h2v2h-2ZM704 14h2v2h-2ZM952 1h2v2h-2ZM24 12h2v2h-2ZM42 6h2v2h-2ZM192 0h2v2h-2ZM162 58h2v2h-2ZM678 129h2v2h-2ZM273 34h2v2h-2ZM485 20h2v2h-2ZM362 127h2v2h-2ZM851 87h2v2h-2ZM401 71h2v2h-2ZM1012 31h2v2h-2ZM701 88h2v2h-2ZM285 114h2v2h-2ZM519 97h2v2h-2ZM278 79h2v2h-2ZM832 89h2v2h-2ZM182 96h2v2h-2ZM796 131h2v2h-2ZM643 106h2v2h-2ZM273 73h2v2h-2ZM1015 34h2v2h-2ZM203 98h2v2h-2ZM1024 124h2v2h-2ZM968 114h2v2h-2ZM106 72h2v2h-2ZM1030 7h2v2h-2ZM264 109h2v2h-2ZM772 54h2v2h-2ZM6 133h2v2h-2ZM580 106h2v2h-2ZM661 27h2v2h-2ZM544 109h2v2h-2ZM295 54h2v2h-2ZM16 29h2v2h-2ZM878 137h2v2h-2ZM865 86h2v2h-2ZM691 70h2v2h-2ZM821 102h2v2h-2ZM998 15h2v2h-2ZM794 50h2v2h-2ZM229 62h2v2h-2ZM77 82h2v2h-2ZM823 47h2v2h-2ZM140 95h2v2h-2ZM686 46h2v2h-2ZM796 136h2v2h-2ZM27 139h2v2h-2ZM941 80h2v2h-2ZM117 139h2v2h-2ZM958 46h2v2h-2ZM600 61h2v2h-2ZM487 98h2v2h-2ZM43 53h2v2h-2ZM98 126h2v2h-2ZM170 120h2v2h-2ZM585 31h2v2h-2ZM824 86h2v2h-2ZM911 66h2v2h-2ZM357 29h2v2h-2ZM131 139h2v2h-2ZM787 40h2v2h-2ZM40 27h2v2h-2ZM766 85h2v2h-2ZM244 53h2v2h-2ZM58 67h2v2h-2ZM669 114h2v2h-2ZM-4 6h2v2h-2ZM191 5h2v2h-2ZM753 99h2v2h-2ZM236 131h2v2h-2ZM799 94h2v2h-2ZM593 100h2v2h-2ZM415 71h2v2h-2ZM80 75h2v2h-2ZM75 104h2v2h-2ZM83 31h2v2h-2ZM35 82h2v2h-2ZM434 51h2v2h-2ZM770 11h2v2h-2ZM450 49h2v2h-2ZM933 101h2v2h-2ZM95 84h2v2h-2ZM191 44h2v2h-2ZM847 57h2v2h-2ZM690 112h2v2h-2ZM592 139h2v2h-2ZM948 60h2v2h-2ZM103 133h2v2h-2ZM762 107h2v2h-2ZM465 75h2v2h-2ZM672 1h2v2h-2ZM763 125h2v2h-2ZM7 26h2v2h-2ZM487 41h2v2h-2ZM86 129h2v2h-2ZM745 4h2v2h-2ZM773 10h2v2h-2ZM765 113h2v2h-2ZM433 119h2v2h-2ZM613 25h2v2h-2ZM935 26h2v2h-2Z"/></defs>
+<g opacity="0.22" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+<use href="#dots0" y="140"/>
+<use href="#dots0" y="280"/>
+</g>
+<defs><path id="dots1" d="M346 116h7v2h-7ZM349 113h1v8h-1ZM1032 86h3v3h-3ZM548 41h3v3h-3ZM744 117h3v3h-3ZM104 70h3v3h-3ZM562 111h3v3h-3ZM308 63h7v2h-7ZM311 60h1v8h-1ZM317 106h3v3h-3ZM832 71h3v3h-3ZM896 15h3v3h-3ZM60 87h3v3h-3ZM543 16h3v3h-3ZM411 42h7v2h-7ZM414 39h1v8h-1ZM753 27h7v2h-7ZM756 24h1v8h-1ZM474 85h7v2h-7ZM477 82h1v8h-1ZM675 132h7v2h-7ZM678 129h1v8h-1ZM50 17h3v3h-3ZM742 60h3v3h-3ZM761 67h3v3h-3ZM714 71h7v2h-7ZM717 68h1v8h-1ZM147 77h7v2h-7ZM150 74h1v8h-1ZM31 117h7v2h-7ZM34 114h1v8h-1ZM158 72h3v3h-3ZM133 5h3v3h-3ZM305 1h7v2h-7ZM308 -2h1v8h-1ZM890 105h3v3h-3ZM299 60h3v3h-3ZM794 59h3v3h-3ZM716 111h7v2h-7ZM719 108h1v8h-1ZM240 49h3v3h-3ZM28 130h3v3h-3ZM535 98h3v3h-3ZM491 46h3v3h-3ZM876 37h3v3h-3ZM468 71h7v2h-7ZM471 68h1v8h-1ZM496 48h3v3h-3ZM524 113h3v3h-3ZM170 122h3v3h-3ZM554 87h7v2h-7ZM557 84h1v8h-1ZM232 60h3v3h-3ZM233 0h7v2h-7ZM236 -3h1v8h-1ZM864 5h3v3h-3ZM224 117h3v3h-3ZM435 46h3v3h-3ZM733 13h3v3h-3ZM387 14h7v2h-7ZM390 11h1v8h-1ZM589 105h3v3h-3ZM380 137h3v3h-3ZM442 3h7v2h-7ZM445 0h1v8h-1ZM630 110h3v3h-3ZM703 6h3v3h-3ZM205 107h3v3h-3ZM987 46h3v3h-3ZM437 68h3v3h-3ZM939 30h3v3h-3ZM319 108h3v3h-3ZM493 134h3v3h-3ZM927 5h3v3h-3ZM190 108h3v3h-3ZM388 127h3v3h-3ZM986 2h3v3h-3ZM6 82h3v3h-3ZM760 10h7v2h-7ZM763 7h1v8h-1ZM178 101h3v3h-3ZM447 51h3v3h-3ZM343 118h3v3h-3ZM566 76h3v3h-3ZM883 95h3v3h-3ZM683 6h3v3h-3ZM926 35h7v2h-7ZM929 32h1v8h-1ZM500 99h3v3h-3ZM212 35h3v3h-3ZM861 41h3v3h-3ZM613 51h7v2h-7ZM616 48h1v8h-1ZM483 87h3v3h-3ZM582 55h3v3h-3ZM373 41h3v3h-3ZM972 107h3v3h-3ZM775 89h3v3h-3ZM963 40h3v3h-3Z"/></defs>
+<g opacity="0.34" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+<use href="#dots1" y="140"/>
+<use href="#dots1" y="280"/>
+</g>
+<path stroke="#aebee8" stroke-width="5" d="M206 42v316"/>
+<g transform="translate(30 30) scale(2)"><path fill="#6df4d1" d="M7 2h2v1h-2ZM7 3h2v1h-2ZM4 4h1v1h-1ZM7 4h2v1h-2ZM11 4h1v1h-1ZM3 5h2v1h-2ZM6 5h2v1h-2ZM11 5h2v1h-2ZM2 6h2v1h-2ZM6 6h2v1h-2ZM12 6h2v1h-2ZM1 7h2v1h-2ZM6 7h2v1h-2ZM13 7h2v1h-2ZM1 8h2v1h-2ZM6 8h2v1h-2ZM13 8h2v1h-2ZM2 9h2v1h-2ZM5 9h2v1h-2ZM12 9h2v1h-2ZM3 10h4v1h-4ZM11 10h2v1h-2ZM4 11h3v1h-3ZM11 11h1v1h-1ZM5 12h2v1h-2ZM5 13h2v1h-2Z"/><path fill="#eafaff" d=""/><path fill="#131936" d=""/></g>
+<text x="77" y="55" font-size="25" font-weight="bold" fill="#6df4d1">Backend</text>
+<path d="M206 42H995" stroke="#6df4d1" stroke-width="5" stroke-linecap="round"/>
+<circle cx="206" cy="42" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="206" cy="42" r="6" fill="#6df4d1"/>
+<circle cx="293" cy="42" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="293" cy="42" r="3.5" fill="#fff8eb"/>
+<text x="293" y="76" font-size="23" text-anchor="middle" fill="#ebf2ff">Java</text>
+<circle cx="454" cy="42" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="454" cy="42" r="3.5" fill="#fff8eb"/>
+<text x="454" y="76" font-size="23" text-anchor="middle" fill="#ebf2ff">Spring Boot</text>
+<circle cx="620" cy="42" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="620" cy="42" r="3.5" fill="#fff8eb"/>
+<text x="620" y="76" font-size="23" text-anchor="middle" fill="#ebf2ff">Rust</text>
+<circle cx="768" cy="42" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="768" cy="42" r="3.5" fill="#fff8eb"/>
+<text x="768" y="76" font-size="23" text-anchor="middle" fill="#ebf2ff">Python</text>
+<circle cx="925" cy="42" r="8" stroke="#6df4d1" stroke-width="4" fill="#101735"/><circle cx="925" cy="42" r="3.5" fill="#fff8eb"/>
+<text x="925" y="76" font-size="23" text-anchor="middle" fill="#ebf2ff">Node.js</text>
+<g transform="translate(262 39) scale(1 1)"><g transform="translate(257 0)"><use href="#train" color="#6df4d1" transform="scale(1.27)"/></g></g>
+<g transform="translate(30 109) scale(2)"><path fill="#7fcfff" d="M4 1h8v1h-8ZM3 2h10v1h-10ZM1 3h2v1h-2ZM13 3h2v1h-2ZM1 4h3v1h-3ZM12 4h3v1h-3ZM1 5h14v1h-14ZM3 6h10v1h-10ZM1 7h2v1h-2ZM13 7h2v1h-2ZM1 8h14v1h-14ZM1 9h3v1h-3ZM12 9h3v1h-3ZM3 10h10v1h-10ZM1 11h2v1h-2ZM13 11h2v1h-2ZM1 12h14v1h-14ZM2 13h12v1h-12Z"/><path fill="#eafaff" d="M4 0h8v1h-8ZM2 1h2v1h-2ZM12 1h2v1h-2ZM1 2h2v1h-2ZM13 2h2v1h-2ZM3 3h10v1h-10ZM4 14h8v1h-8Z"/><path fill="#131936" d="M4 4h8v1h-8ZM1 6h2v1h-2ZM13 6h2v1h-2ZM3 7h10v1h-10ZM4 9h8v1h-8ZM1 10h2v1h-2ZM13 10h2v1h-2ZM3 11h10v1h-10Z"/></g>
+<text x="77" y="134" font-size="25" font-weight="bold" fill="#7fcfff">Data</text>
+<path d="M206 121H995" stroke="#7fcfff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="206" cy="121" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="206" cy="121" r="6" fill="#7fcfff"/>
+<circle cx="316" cy="121" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="316" cy="121" r="3.5" fill="#fff8eb"/>
+<text x="316" y="155" font-size="23" text-anchor="middle" fill="#ebf2ff">PostgreSQL</text>
+<circle cx="526" cy="121" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="526" cy="121" r="3.5" fill="#fff8eb"/>
+<text x="526" y="155" font-size="23" text-anchor="middle" fill="#ebf2ff">Kafka</text>
+<circle cx="728" cy="121" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="728" cy="121" r="3.5" fill="#fff8eb"/>
+<text x="728" y="155" font-size="23" text-anchor="middle" fill="#ebf2ff">DynamoDB</text>
+<circle cx="924" cy="121" r="8" stroke="#7fcfff" stroke-width="4" fill="#101735"/><circle cx="924" cy="121" r="3.5" fill="#fff8eb"/>
+<text x="924" y="155" font-size="23" text-anchor="middle" fill="#ebf2ff">Convex</text>
+<g transform="translate(30 188) scale(2)"><path fill="#bd9cff" d="M6 3h5v1h-5ZM5 4h7v1h-7ZM5 5h7v1h-7ZM4 6h9v1h-9ZM2 7h13v1h-13ZM1 8h15v1h-15ZM1 9h15v1h-15ZM0 10h16v1h-16ZM1 11h14v1h-14ZM2 12h12v1h-12Z"/><path fill="#eafaff" d="M6 2h5v1h-5ZM5 3h1v1h-1ZM11 3h1v1h-1ZM4 4h1v1h-1ZM12 4h1v1h-1ZM4 5h1v1h-1ZM12 5h1v1h-1ZM2 6h2v1h-2ZM13 6h2v1h-2ZM1 7h1v1h-1ZM15 7h1v1h-1ZM0 8h1v1h-1ZM0 9h1v1h-1Z"/><path fill="#131936" d=""/></g>
+<text x="77" y="213" font-size="25" font-weight="bold" fill="#bd9cff">Cloud</text>
+<path d="M206 200H995" stroke="#bd9cff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="206" cy="200" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="206" cy="200" r="6" fill="#bd9cff"/>
+<circle cx="316" cy="200" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="316" cy="200" r="3.5" fill="#fff8eb"/>
+<text x="316" y="234" font-size="23" text-anchor="middle" fill="#ebf2ff">AWS</text>
+<circle cx="526" cy="200" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="526" cy="200" r="3.5" fill="#fff8eb"/>
+<text x="526" y="234" font-size="23" text-anchor="middle" fill="#ebf2ff">Docker</text>
+<circle cx="728" cy="200" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="728" cy="200" r="3.5" fill="#fff8eb"/>
+<text x="728" y="234" font-size="23" text-anchor="middle" fill="#ebf2ff">Kubernetes</text>
+<circle cx="924" cy="200" r="8" stroke="#bd9cff" stroke-width="4" fill="#101735"/><circle cx="924" cy="200" r="3.5" fill="#fff8eb"/>
+<text x="924" y="234" font-size="23" text-anchor="middle" fill="#ebf2ff">Terraform</text>
+<g transform="translate(30 267) scale(2)"><path fill="#ff9bc5" d="M3 0h10v1h-10ZM2 1h1v1h-1ZM13 1h1v1h-1ZM2 2h1v1h-1ZM13 2h1v1h-1ZM2 3h1v1h-1ZM13 3h1v1h-1ZM2 4h1v1h-1ZM5 4h6v1h-6ZM13 4h1v1h-1ZM2 5h1v1h-1ZM5 5h6v1h-6ZM13 5h1v1h-1ZM2 6h1v1h-1ZM5 6h2v1h-2ZM9 6h2v1h-2ZM13 6h1v1h-1ZM2 7h1v1h-1ZM5 7h2v1h-2ZM9 7h2v1h-2ZM13 7h1v1h-1ZM2 8h1v1h-1ZM5 8h6v1h-6ZM13 8h1v1h-1ZM2 9h1v1h-1ZM5 9h6v1h-6ZM13 9h1v1h-1ZM2 10h1v1h-1ZM13 10h1v1h-1ZM2 11h1v1h-1ZM13 11h1v1h-1ZM2 12h12v1h-12ZM2 13h4v1h-4ZM10 13h4v1h-4ZM2 14h12v1h-12ZM3 15h10v1h-10Z"/><path fill="#eafaff" d="M3 1h10v1h-10ZM7 6h2v1h-2ZM7 7h2v1h-2ZM6 13h4v1h-4Z"/><path fill="#131936" d="M3 2h10v1h-10ZM3 3h10v1h-10ZM3 4h2v1h-2ZM11 4h2v1h-2ZM3 5h2v1h-2ZM11 5h2v1h-2ZM3 6h2v1h-2ZM11 6h2v1h-2ZM3 7h2v1h-2ZM11 7h2v1h-2ZM3 8h2v1h-2ZM11 8h2v1h-2ZM3 9h2v1h-2ZM11 9h2v1h-2ZM3 10h10v1h-10ZM3 11h10v1h-10Z"/></g>
+<text x="77" y="292" font-size="25" font-weight="bold" fill="#ff9bc5">Apps</text>
+<path d="M206 279H995" stroke="#ff9bc5" stroke-width="5" stroke-linecap="round"/>
+<circle cx="206" cy="279" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="206" cy="279" r="6" fill="#ff9bc5"/>
+<circle cx="316" cy="279" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="316" cy="279" r="3.5" fill="#fff8eb"/>
+<text x="316" y="313" font-size="23" text-anchor="middle" fill="#ebf2ff">TypeScript</text>
+<circle cx="526" cy="279" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="526" cy="279" r="3.5" fill="#fff8eb"/>
+<text x="526" y="313" font-size="23" text-anchor="middle" fill="#ebf2ff">React</text>
+<circle cx="728" cy="279" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="728" cy="279" r="3.5" fill="#fff8eb"/>
+<text x="728" y="313" font-size="23" text-anchor="middle" fill="#ebf2ff">Next.js</text>
+<circle cx="924" cy="279" r="8" stroke="#ff9bc5" stroke-width="4" fill="#101735"/><circle cx="924" cy="279" r="3.5" fill="#fff8eb"/>
+<text x="924" y="313" font-size="23" text-anchor="middle" fill="#ebf2ff">React Native</text>
+<g transform="translate(939 276) scale(-1 1)"><g transform="translate(413 0)"><use href="#train" color="#ff9bc5" transform="scale(1.27)"/></g></g>
+<g transform="translate(30 346) scale(2)"><path fill="#ffca74" d="M5 2h2v1h-2ZM9 2h2v1h-2ZM5 3h2v1h-2ZM9 3h2v1h-2ZM5 4h2v1h-2ZM9 4h2v1h-2ZM5 5h2v1h-2ZM9 5h2v1h-2ZM4 6h2v1h-2ZM10 6h2v1h-2ZM4 7h2v1h-2ZM10 7h2v1h-2ZM3 8h2v1h-2ZM11 8h2v1h-2ZM3 9h3v1h-3ZM8 9h5v1h-5ZM2 10h12v1h-12ZM1 11h3v1h-3ZM5 11h10v1h-10ZM1 12h3v1h-3ZM5 12h5v1h-5ZM12 12h3v1h-3ZM0 13h16v1h-16ZM0 14h16v1h-16ZM1 15h14v1h-14Z"/><path fill="#eafaff" d="M5 0h6v1h-6ZM4 1h8v1h-8ZM4 11h1v1h-1ZM4 12h1v1h-1ZM10 12h2v1h-2Z"/><path fill="#131936" d="M7 2h2v1h-2ZM7 3h2v1h-2ZM7 4h2v1h-2ZM7 5h2v1h-2ZM6 6h4v1h-4ZM6 7h4v1h-4ZM5 8h6v1h-6ZM6 9h2v1h-2Z"/></g>
+<text x="77" y="371" font-size="25" font-weight="bold" fill="#ffca74">Testing</text>
+<path d="M206 358H995" stroke="#ffca74" stroke-width="5" stroke-linecap="round"/>
+<circle cx="206" cy="358" r="12" fill="#131736" stroke="#dce9ff" stroke-width="3"/><circle cx="206" cy="358" r="6" fill="#ffca74"/>
+<circle cx="316" cy="358" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="316" cy="358" r="3.5" fill="#fff8eb"/>
+<text x="316" y="392" font-size="23" text-anchor="middle" fill="#ebf2ff">Selenium</text>
+<circle cx="526" cy="358" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="526" cy="358" r="3.5" fill="#fff8eb"/>
+<text x="526" y="392" font-size="23" text-anchor="middle" fill="#ebf2ff">TestNG</text>
+<circle cx="728" cy="358" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="728" cy="358" r="3.5" fill="#fff8eb"/>
+<text x="728" y="392" font-size="23" text-anchor="middle" fill="#ebf2ff">Appium</text>
+<circle cx="924" cy="358" r="8" stroke="#ffca74" stroke-width="4" fill="#101735"/><circle cx="924" cy="358" r="3.5" fill="#fff8eb"/>
+<text x="924" y="392" font-size="23" text-anchor="middle" fill="#ebf2ff">Postman</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="70" viewBox="0 0 132 70"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="LinkedIn">
+<rect x="-5" y="-5" width="142" height="80" fill="#121c3e"/>
+<style>
+ @keyframes powder {0%{transform:translate(0,0)}25%{transform:translate(9px,35px)}
+  50%{transform:translate(2px,70px)}75%{transform:translate(-6px,105px)}
+  100%{transform:translate(0,140px)}}
+</style>
+<defs><path id="dots0" d="M6 41h2v2h-2ZM114 138h2v2h-2ZM135 54h2v2h-2ZM1 139h2v2h-2ZM65 114h2v2h-2ZM73 75h2v2h-2ZM4 11h2v2h-2ZM63 106h2v2h-2ZM121 64h2v2h-2ZM112 29h2v2h-2ZM116 12h2v2h-2ZM51 27h2v2h-2ZM1 76h2v2h-2ZM-4 1h2v2h-2ZM21 13h2v2h-2ZM16 71h2v2h-2ZM82 98h2v2h-2ZM19 51h2v2h-2ZM79 108h2v2h-2ZM101 25h2v2h-2ZM63 78h2v2h-2ZM128 88h2v2h-2ZM0 0h2v2h-2ZM80 90h2v2h-2ZM26 47h2v2h-2ZM128 101h2v2h-2Z"/></defs>
+<g opacity="0.34" fill="#e2f6ff" style="animation:powder 8s linear infinite">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+</g>
+<defs><path id="dots1" d="M18 58h3v3h-3ZM11 13h3v3h-3ZM124 119h3v3h-3ZM47 79h3v3h-3ZM8 67h3v3h-3ZM66 82h3v3h-3ZM120 19h3v3h-3ZM118 78h3v3h-3ZM53 67h3v3h-3ZM7 91h3v3h-3Z"/></defs>
+<g opacity="0.52" fill="#e2f6ff" style="animation:powder 4.6s linear infinite">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+</g>
+<text x="66" y="47.6" font-size="24" font-weight="600" fill="#99edff" text-anchor="middle">LinkedIn</text><path d="M14 54.6h104" stroke="#62b6dc" stroke-width="1.5"/>
+</svg>

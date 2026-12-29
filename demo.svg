@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="66" viewBox="0 0 400 66"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Demo">
+<rect x="-5" y="-5" width="410" height="76" fill="#121c3e"/>
+<style>
+ @keyframes powder {0%{transform:translate(0,0)}25%{transform:translate(9px,35px)}
+  50%{transform:translate(2px,70px)}75%{transform:translate(-6px,105px)}
+  100%{transform:translate(0,140px)}}
+</style>
+<defs><path id="dots0" d="M331 22h2v2h-2ZM3 8h2v2h-2ZM359 0h2v2h-2ZM317 11h2v2h-2ZM340 55h2v2h-2ZM310 52h2v2h-2ZM309 113h2v2h-2ZM60 53h2v2h-2ZM383 123h2v2h-2ZM247 99h2v2h-2ZM286 110h2v2h-2ZM214 82h2v2h-2ZM167 123h2v2h-2ZM152 79h2v2h-2ZM92 50h2v2h-2ZM362 1h2v2h-2ZM137 97h2v2h-2ZM51 67h2v2h-2ZM389 33h2v2h-2ZM342 137h2v2h-2ZM180 91h2v2h-2ZM5 129h2v2h-2ZM188 72h2v2h-2ZM86 12h2v2h-2ZM88 27h2v2h-2ZM29 27h2v2h-2ZM265 123h2v2h-2ZM314 21h2v2h-2ZM104 128h2v2h-2ZM62 87h2v2h-2ZM85 45h2v2h-2ZM87 83h2v2h-2ZM81 11h2v2h-2ZM297 130h2v2h-2ZM400 105h2v2h-2ZM5 23h2v2h-2ZM102 66h2v2h-2ZM252 18h2v2h-2ZM380 100h2v2h-2ZM305 22h2v2h-2ZM43 72h2v2h-2ZM387 4h2v2h-2ZM120 1h2v2h-2ZM357 23h2v2h-2ZM29 67h2v2h-2ZM395 127h2v2h-2ZM403 117h2v2h-2ZM134 76h2v2h-2ZM45 62h2v2h-2ZM277 112h2v2h-2ZM346 109h2v2h-2ZM384 105h2v2h-2ZM337 56h2v2h-2ZM123 131h2v2h-2ZM407 111h2v2h-2ZM200 70h2v2h-2ZM327 104h2v2h-2ZM141 61h2v2h-2ZM161 8h2v2h-2ZM22 2h2v2h-2ZM73 23h2v2h-2ZM277 98h2v2h-2ZM262 41h2v2h-2ZM30 104h2v2h-2ZM220 9h2v2h-2ZM52 6h2v2h-2ZM201 119h2v2h-2ZM85 80h2v2h-2ZM29 102h2v2h-2ZM217 13h2v2h-2ZM172 23h2v2h-2ZM335 94h2v2h-2ZM52 134h2v2h-2ZM-4 10h2v2h-2ZM212 0h2v2h-2ZM128 68h2v2h-2ZM290 73h2v2h-2ZM101 33h2v2h-2ZM192 81h2v2h-2ZM82 47h2v2h-2Z"/></defs>
+<g opacity="0.39" fill="#e2f6ff" style="animation:powder 8s linear infinite">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+</g>
+<defs><path id="dots1" d="M378 27h3v3h-3ZM75 137h3v3h-3ZM321 90h3v3h-3ZM99 79h3v3h-3ZM219 120h3v3h-3ZM288 30h3v3h-3ZM302 101h7v2h-7ZM305 98h1v8h-1ZM33 62h7v2h-7ZM36 59h1v8h-1ZM132 42h3v3h-3ZM355 88h7v2h-7ZM358 85h1v8h-1ZM311 93h3v3h-3ZM148 108h3v3h-3ZM385 116h3v3h-3ZM389 98h3v3h-3ZM90 42h3v3h-3ZM16 115h3v3h-3ZM306 22h3v3h-3ZM270 4h3v3h-3ZM127 44h3v3h-3ZM140 133h7v2h-7ZM143 130h1v8h-1ZM8 92h3v3h-3ZM64 10h3v3h-3ZM211 100h3v3h-3ZM325 69h3v3h-3ZM121 116h3v3h-3ZM357 71h3v3h-3ZM284 8h3v3h-3ZM378 39h7v2h-7ZM381 36h1v8h-1ZM342 133h3v3h-3ZM178 48h3v3h-3ZM267 100h3v3h-3Z"/></defs>
+<g opacity="0.60" fill="#e2f6ff" style="animation:powder 4.6s linear infinite">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+</g>
+<text x="200" y="40.26" font-size="26" font-weight="600" fill="#95e4ff" text-anchor="middle">Demo ↗</text>
+</svg>

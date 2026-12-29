@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="70" viewBox="0 0 126 70"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Résumé">
+<rect x="-5" y="-5" width="136" height="80" fill="#121c3e"/>
+<defs><path id="dots0" d="M1 30h2v2h-2ZM105 17h2v2h-2ZM53 123h2v2h-2ZM124 78h2v2h-2ZM61 55h2v2h-2ZM69 17h2v2h-2ZM65 103h2v2h-2ZM132 17h2v2h-2ZM-3 78h2v2h-2ZM85 99h2v2h-2ZM20 19h2v2h-2ZM107 2h2v2h-2ZM68 9h2v2h-2ZM90 47h2v2h-2ZM104 56h2v2h-2ZM12 114h2v2h-2ZM3 127h2v2h-2ZM23 88h2v2h-2ZM37 75h2v2h-2ZM-1 33h2v2h-2ZM121 65h2v2h-2ZM-8 69h2v2h-2ZM107 78h2v2h-2ZM15 31h2v2h-2ZM23 87h2v2h-2Z"/></defs>
+<g opacity="0.34" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+</g>
+<defs><path id="dots1" d="M14 124h3v3h-3ZM56 132h3v3h-3ZM125 14h3v3h-3ZM115 16h3v3h-3ZM71 24h3v3h-3ZM13 120h3v3h-3ZM53 78h3v3h-3ZM116 54h3v3h-3ZM98 24h3v3h-3ZM86 63h3v3h-3Z"/></defs>
+<g opacity="0.52" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+</g>
+<text x="63" y="47.6" font-size="24" font-weight="600" fill="#99edff" text-anchor="middle">Résumé</text><path d="M24 54.6h78" stroke="#62b6dc" stroke-width="1.5"/>
+</svg>

@@ -1,4 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 98" width="516" height="294" role="img" aria-label="AI gateway">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Gateway">
+<rect x="-5" y="-5" width="410" height="220" fill="#121c3e"/>
+<defs><path id="dots0" d="M109 77h2v2h-2ZM408 57h2v2h-2ZM147 98h2v2h-2ZM246 60h2v2h-2ZM404 29h2v2h-2ZM10 78h2v2h-2ZM300 18h2v2h-2ZM124 33h2v2h-2ZM79 95h2v2h-2ZM321 48h2v2h-2ZM161 43h2v2h-2ZM333 123h2v2h-2ZM49 58h2v2h-2ZM61 122h2v2h-2ZM1 56h2v2h-2ZM238 91h2v2h-2ZM252 35h2v2h-2ZM95 83h2v2h-2ZM363 55h2v2h-2ZM298 63h2v2h-2ZM385 56h2v2h-2ZM25 29h2v2h-2ZM1 56h2v2h-2ZM354 29h2v2h-2ZM43 22h2v2h-2ZM103 95h2v2h-2ZM355 81h2v2h-2ZM292 127h2v2h-2ZM338 98h2v2h-2ZM387 52h2v2h-2ZM196 34h2v2h-2ZM269 90h2v2h-2ZM115 67h2v2h-2ZM84 89h2v2h-2ZM153 113h2v2h-2ZM25 42h2v2h-2ZM34 78h2v2h-2ZM115 36h2v2h-2ZM71 107h2v2h-2ZM-1 54h2v2h-2ZM368 132h2v2h-2ZM329 36h2v2h-2ZM344 71h2v2h-2ZM58 121h2v2h-2ZM327 37h2v2h-2ZM312 93h2v2h-2ZM326 41h2v2h-2ZM247 112h2v2h-2ZM132 20h2v2h-2ZM364 42h2v2h-2ZM408 5h2v2h-2ZM69 11h2v2h-2ZM81 40h2v2h-2ZM217 125h2v2h-2ZM153 83h2v2h-2ZM401 64h2v2h-2ZM29 111h2v2h-2ZM161 88h2v2h-2ZM-8 13h2v2h-2ZM127 122h2v2h-2ZM26 17h2v2h-2ZM44 64h2v2h-2ZM263 79h2v2h-2ZM355 94h2v2h-2ZM260 111h2v2h-2ZM313 24h2v2h-2ZM158 105h2v2h-2ZM165 82h2v2h-2ZM84 37h2v2h-2ZM94 59h2v2h-2ZM321 8h2v2h-2ZM82 125h2v2h-2ZM207 9h2v2h-2ZM67 138h2v2h-2ZM-2 47h2v2h-2ZM256 126h2v2h-2ZM366 17h2v2h-2ZM230 58h2v2h-2ZM4 134h2v2h-2ZM286 112h2v2h-2Z"/></defs>
+<g opacity="0.50" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+<use href="#dots0" y="140"/>
+</g>
+<defs><path id="dots1" d="M15 3h3v3h-3ZM190 112h3v3h-3ZM12 47h3v3h-3ZM110 72h3v3h-3ZM302 21h3v3h-3ZM357 47h3v3h-3ZM329 92h3v3h-3ZM354 32h3v3h-3ZM234 18h3v3h-3ZM262 103h3v3h-3ZM244 114h3v3h-3ZM215 87h3v3h-3ZM309 63h3v3h-3ZM215 135h3v3h-3ZM-4 72h3v3h-3ZM348 51h3v3h-3ZM142 103h7v2h-7ZM145 100h1v8h-1ZM232 110h3v3h-3ZM2 66h3v3h-3ZM331 35h3v3h-3ZM121 136h3v3h-3ZM211 49h3v3h-3ZM37 129h3v3h-3ZM202 3h3v3h-3ZM298 45h3v3h-3ZM340 132h3v3h-3ZM232 110h7v2h-7ZM235 107h1v8h-1ZM392 138h7v2h-7ZM395 135h1v8h-1ZM192 13h3v3h-3ZM357 84h3v3h-3ZM85 86h3v3h-3Z"/></defs>
+<g opacity="0.77" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+<use href="#dots1" y="140"/>
+</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 98" x="27" y="3" width="346" height="204" role="img" aria-label="AI gateway">
 
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102952"/><stop offset=".56" stop-color="#287ca0"/><stop offset=".82" stop-color="#70ffdc"/></linearGradient>
@@ -117,3 +132,5 @@
 <g transform="translate(86 36)"><ellipse rx="35" ry="9" stroke="#c2fffb" fill="none" opacity=".38"/><g><rect x="-2" y="-2" width="4" height="4" fill="#eafff2"/></g></g>
 </g><rect y="49" width="172" height="49" fill="url(#fade)"/>
 <text x="86" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#fffaed">AI gateway</text></g></svg>
+
+</svg>

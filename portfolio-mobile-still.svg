@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="70" viewBox="0 0 150 70"
+  style="background:#121c3e" preserveAspectRatio="none" font-family="Arial, sans-serif" role="img" aria-label="Portfolio">
+<rect x="-5" y="-5" width="160" height="80" fill="#121c3e"/>
+<defs><path id="dots0" d="M130 52h2v2h-2ZM20 48h2v2h-2ZM42 5h2v2h-2ZM117 12h2v2h-2ZM39 12h2v2h-2ZM118 121h2v2h-2ZM157 17h2v2h-2ZM129 119h2v2h-2ZM151 26h2v2h-2ZM37 115h2v2h-2ZM108 110h2v2h-2ZM119 101h2v2h-2ZM96 126h2v2h-2ZM17 135h2v2h-2ZM-7 32h2v2h-2ZM148 95h2v2h-2ZM80 52h2v2h-2ZM153 39h2v2h-2ZM50 41h2v2h-2ZM7 79h2v2h-2ZM114 115h2v2h-2ZM75 32h2v2h-2ZM152 41h2v2h-2ZM86 73h2v2h-2ZM49 70h2v2h-2ZM142 49h2v2h-2ZM106 3h2v2h-2ZM12 45h2v2h-2ZM59 125h2v2h-2ZM103 33h2v2h-2Z"/></defs>
+<g opacity="0.34" fill="#e2f6ff">
+<use href="#dots0" y="-140"/>
+<use href="#dots0" y="0"/>
+</g>
+<defs><path id="dots1" d="M70 49h7v2h-7ZM73 46h1v8h-1ZM44 102h7v2h-7ZM47 99h1v8h-1ZM62 39h7v2h-7ZM65 36h1v8h-1ZM136 59h3v3h-3ZM-1 133h3v3h-3ZM107 48h3v3h-3ZM116 136h3v3h-3ZM119 2h3v3h-3ZM75 104h7v2h-7ZM78 101h1v8h-1ZM92 34h3v3h-3ZM110 50h3v3h-3ZM-6 59h3v3h-3Z"/></defs>
+<g opacity="0.52" fill="#e2f6ff">
+<use href="#dots1" y="-140"/>
+<use href="#dots1" y="0"/>
+</g>
+<text x="80" y="47.6" font-size="24" font-weight="600" fill="#99edff" text-anchor="middle">Portfolio</text><path d="M22 54.6h117" stroke="#62b6dc" stroke-width="1.5"/>
+</svg>
