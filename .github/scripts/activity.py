@@ -6,8 +6,8 @@ from datetime import date
 from itertools import groupby
 from pathlib import Path
 
-WIDTH, HEIGHT = 960, 410
-PITCH, TOP = 17, 267
+WIDTH = 960
+PITCH = 17
 EMPTY = "#293356"
 COLORS = ("#6253ad", "#8773ee", "#54bcf2", "#6cf2cf")
 BODY = ("#ffbc59", "#ffa156", "#ff825f", "#ff716e", "#f35983", "#e64e94", "#ce4fa9", "#b55aca")
@@ -132,23 +132,30 @@ def icon(name, x, y):
     return f'<g transform="translate({x} {y}) scale(2.6)">{artwork[name]}</g>'
 
 
-def header(numbers, dates):
-    result = ['''<defs>
+def header(numbers, dates, mobile, height):
+    scale, cols = (1.5, 2) if mobile else (1, 3)
+    boundary = 280 if mobile else 196
+    lines = "M320 31v220M24 280h592" if mobile else "M320 31v139M640 31v139M30 196h900"
+    result = [f'''<defs>
   <linearGradient id="night" x2="1" y2="1">
     <stop stop-color="#191f49"/><stop offset=".55" stop-color="#151c3e"/><stop offset="1" stop-color="#111833"/>
   </linearGradient>
 </defs>
-<rect width="960" height="410" rx="12" fill="url(#night)"/>
-<path stroke="#363c67" stroke-width="2" d="M320 31v139M640 31v139M30 196h900"/>''']
+<rect width="960" height="{height}" rx="12" fill="url(#night)"/>
+<g transform="scale({scale})">
+<path stroke="#363c67" stroke-width="2" d="{lines}"/>''']
     for i, (label, value, symbol) in enumerate(numbers):
-        x, y = 39 + 320*(i % 3), 57 + 84*(i // 3)
+        x, y = 39 + 320*(i % cols), 57 + 84*(i // cols)
         result.append(icon(symbol, x, y-21))
         result.append(f'<text x="{x+63}" y="{y}" font-size="42" font-weight="bold" fill="#fff9ee">{value}</text>')
-        result.append(f'<text x="{x+63}" y="{y+30}" font-size="24" fill="#c2cdee">{label}</text>')
+        result.append(f'<text x="{x+63}" y="{y+30}" font-size="{26 if mobile else 24}" fill="#c2cdee">{label}</text>')
+    result.append(f'<g transform="translate(0 {boundary-196})">')
     result.append(f'<text x="31" y="232" font-size="21" fill="#c3cded">{dates}</text>')
+    result.append(f'<g transform="translate({-312 if mobile else 0} 0)">')
     result.append('<g font-size="19" fill="#adb9dc"><text x="690" y="232">Less</text><text x="882" y="232">More</text></g>')
     for i, color in enumerate((EMPTY, *COLORS)):
         result.append(f'<rect x="{748+26*i}" y="216" width="17" height="17" rx="3" fill="{color}"/>')
+    result.append("</g></g></g>")
     return result
 
 
@@ -196,7 +203,9 @@ def animation(path, food, center):
     return '<style>\n' + '\n'.join(css) + '\n</style>', snake
 
 
-def render(user, animated):
+def render(user, animated, mobile=False):
+    height = 650 if mobile else 410
+    top = height - 143
     numbers, days = stats(user)
     cells, dates = calendar_grid(days)
     columns = max(x for x, _ in cells) + 1
@@ -207,14 +216,14 @@ def render(user, animated):
 
     def center(point):
         x, y = point
-        return start+x*PITCH, TOP+y*PITCH
+        return start+x*PITCH, top+y*PITCH
 
     summary = ", ".join(f"{n} {label.lower()}" for label, n, _ in numbers)
-    pieces = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}"
+    pieces = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" height="{height}"
     font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
 <title id="title">GitHub stats and contribution calendar</title>
 <desc id="desc">{dates}. {summary}.</desc>''']
-    pieces.extend(header(numbers, dates))
+    pieces.extend(header(numbers, dates, mobile, height))
     snake = []
     if animated:
         style, snake = animation(path, food, center)
@@ -238,5 +247,7 @@ if __name__ == "__main__":
     profile = json.load(sys.stdin)["data"]["user"]
     output = Path(sys.argv[1])
     output.mkdir(parents=True, exist_ok=True)
-    for animated, name in [(True, "activity.svg"), (False, "activity-still.svg")]:
-        (output / name).write_text(render(profile, animated), encoding="utf-8")
+    for mobile, size in [(False, ""), (True, "-mobile")]:
+        for animated, motion in [(True, ""), (False, "-still")]:
+            filename = output / f"activity{size}{motion}.svg"
+            filename.write_text(render(profile, animated, mobile), encoding="utf-8")

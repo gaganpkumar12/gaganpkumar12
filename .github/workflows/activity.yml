@@ -1,4 +1,4 @@
-name: Refresh GitHub stats and contribution snake
+name: Refresh stats, contribution snake and seasonal skyline
 
 on:
   schedule:
@@ -22,7 +22,9 @@ jobs:
         run: |
           gh api graphql -f name="$GITHUB_REPOSITORY_OWNER" -F query=@.github/scripts/activity.graphql \
             | python3 .github/scripts/activity.py "$RUNNER_TEMP/cards"
-      - name: Publish both versions together on the assets branch
+      - name: Choose the Bengaluru skyline for today
+        run: python3 .github/scripts/season.py "$RUNNER_TEMP/cards"
+      - name: Publish the profile images together
         shell: bash
         run: |
           if git ls-remote --exit-code --heads origin profile-assets; then
@@ -33,7 +35,7 @@ jobs:
           fi
 
           cp "$RUNNER_TEMP"/cards/*.svg .
-          git add -- activity.svg activity-still.svg
+          git add -- activity*.svg skyline*.svg ledger-still.svg gateway-still.svg release-still.svg
           if git diff --cached --quiet; then
             echo "Already up to date"
             exit 0
