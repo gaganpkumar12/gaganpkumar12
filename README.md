@@ -1,12 +1,11 @@
 <p>
   <a href="https://www.gaganpkumar.me/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/bengaluru-still.png">
-      <img src="assets/bengaluru.svg" width="100%" alt="Gagan Prasanna · Backend &amp; Cloud · Bengaluru, India">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/skyline-still.svg">
+      <img src="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/skyline.svg" width="100%" alt="Gagan Prasanna · Backend &amp; Cloud · Bengaluru, India">
     </picture>
   </a>
 </p>
-
 
 <p align="center">
   <a href="https://www.gaganpkumar.me/"><strong>Portfolio</strong></a> ·
@@ -16,20 +15,49 @@
   <a href="mailto:gaganpkumar12@gmail.com">Email</a>
 </p>
 
-I’m a software engineer at **Clean Fanatics**, where I build booking and payment APIs with TypeScript, Node.js, and Convex.
+<p align="center">
+  Software engineer at <a href="https://www.gaganpkumar.me/experience/clean-fanatics#offline-payments"><strong>Clean Fanatics</strong></a>
+</p>
 
-I built [offline payment verification](https://www.gaganpkumar.me/experience/clean-fanatics#offline-payments) for our delivery app. Staff scan a QR code on the customer’s phone, and the app checks the signed receipt without a network connection.
+## Projects
 
-## Selected projects
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/settlement-reconciliation" title="View Settlement reconciliation on GitHub">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/ledger-still.svg">
+          <img src="assets/ledger-scene.svg" width="100%" alt="Settlement reconciliation">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/settlement-reconciliation#demo">Demo&nbsp;↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/rust-inference-gateway" title="View Rust inference gateway on GitHub">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/gateway-still.svg">
+          <img src="assets/gateway-scene.svg" width="100%" alt="Rust inference gateway">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/rust-inference-gateway#demo">Demo&nbsp;↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/gaganpkumar12/kubernetes-release-controller" title="View Kubernetes release controller on GitHub">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/release-still.svg">
+          <img src="assets/release-scene.svg" width="100%" alt="Kubernetes release controller">
+        </picture>
+      </a><br>
+      <a href="https://www.gaganpkumar.me/work/kubernetes-release-controller#demo">Demo&nbsp;↗</a>
+    </td>
+  </tr>
+</table>
 
-**[<img src="assets/ledger.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;Settlement reconciliation](https://github.com/gaganpkumar12/settlement-reconciliation)**\
-In my demo, the bank receives $76 of a $77 payout. The ledger tracks the last dollar when it arrives and keeps the original report intact.\
-`Java` `PostgreSQL` `Kafka` &nbsp; [Demo&nbsp;↗](https://www.gaganpkumar.me/work/settlement-reconciliation#demo)
+## GitHub stats
 
-**[<img src="assets/gateway.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;Rust inference gateway](https://github.com/gaganpkumar12/rust-inference-gateway)**\
-An AI request can time out and still cost money. My gateway reserves the credits across restarts until the provider confirms the charge.\
-`Rust` `Axum` `DynamoDB` &nbsp; [Demo&nbsp;↗](https://www.gaganpkumar.me/work/rust-inference-gateway#demo)
-
-**[<img src="assets/release.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;Kubernetes release controller](https://github.com/gaganpkumar12/kubernetes-release-controller)**\
-Checkout returned HTTP 200, but none of the 130 test orders reached fulfillment. My controller caught the failure and rolled back the release.\
-`Java` `Spring Boot` `Argo` &nbsp; [Demo&nbsp;↗](https://www.gaganpkumar.me/work/kubernetes-release-controller#demo)
+<picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/activity-mobile-still.svg">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/activity-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/activity-still.svg">
+  <img src="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/activity.svg" width="100%" alt="GitHub stats for the past year and a pixel snake eating the active days on my contribution calendar">
+</picture>
