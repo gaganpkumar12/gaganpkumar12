@@ -1,0 +1,17 @@
+query($name: String!) {
+  user(login: $name) {
+    repositories(privacy: PUBLIC, ownerAffiliations: [OWNER]) {
+      totalCount
+    }
+    contributionsCollection {
+      totalCommitContributions
+      totalPullRequestContributions
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays { date contributionCount }
+        }
+      }
+    }
+  }
+}
