@@ -24,8 +24,6 @@ jobs:
             | python3 .github/scripts/activity.py "$RUNNER_TEMP/cards"
       - name: Choose the Bengaluru skyline for today
         run: python3 .github/scripts/season.py "$RUNNER_TEMP/cards"
-      - name: Render the linked snowy panels
-        run: python3 .github/scripts/panels.py "$RUNNER_TEMP/cards"
       - name: Publish the profile images together
         shell: bash
         run: |
@@ -37,7 +35,7 @@ jobs:
           fi
 
           cp "$RUNNER_TEMP"/cards/*.svg .
-          git add -- *.svg
+          git add -- activity*.svg skyline*.svg ledger-*.svg gateway-*.svg release-*.svg
           if git diff --cached --quiet; then
             echo "Already up to date"
             exit 0
