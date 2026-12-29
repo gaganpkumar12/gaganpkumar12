@@ -26,6 +26,8 @@
     <td width="33%" align="center">
       <a href="https://github.com/gaganpkumar12/settlement-reconciliation" title="View Settlement reconciliation on GitHub">
         <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/ledger-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/ledger-mobile.svg">
           <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/ledger-still.svg">
           <img src="assets/ledger-scene.svg" width="100%" alt="Settlement reconciliation">
         </picture>
@@ -35,6 +37,8 @@
     <td width="33%" align="center">
       <a href="https://github.com/gaganpkumar12/rust-inference-gateway" title="View Rust inference gateway on GitHub">
         <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/gateway-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/gateway-mobile.svg">
           <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/gateway-still.svg">
           <img src="assets/gateway-scene.svg" width="100%" alt="Rust inference gateway">
         </picture>
@@ -44,6 +48,8 @@
     <td width="33%" align="center">
       <a href="https://github.com/gaganpkumar12/kubernetes-release-controller" title="View Kubernetes release controller on GitHub">
         <picture>
+          <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/release-mobile-still.svg">
+          <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/release-mobile.svg">
           <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gaganpkumar12/gaganpkumar12/profile-assets/release-still.svg">
           <img src="assets/release-scene.svg" width="100%" alt="Kubernetes release controller">
         </picture>
